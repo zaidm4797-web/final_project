@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Jersey Spending Maps</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: #f6f5f1;
+      color: #222;
+    }
+    header {
+      background: #2a5a5b;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    section {
+      background: white;
+      margin: 30px 0;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    }
+    section h2 {
+      margin-top: 0;
+      color: #2a5a5b;
+    }
+    .description {
+      /* Zaid: write your description for each map inside these paragraphs */
+      line-height: 1.6;
+    }
+    section img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .map2 img {
+      max-width: 750px;
+      margin: 0 auto;
+    }
+    iframe {
+      width: 100%;
+      height: 650px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .fullscreen-link {
+      display: inline-block;
+      margin-top: 10px;
+      color: #2a5a5b;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Consumer Spending Across New Jersey (2025)</h1>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Map 1: Household Income and Consumer Spending</h2>
+      <p class="description"></p>
+      <img src="img/map1_income_vs_spending.png" alt="Median household income by census tract and total consumer spending by municipality in New Jersey">
+    </section>
+
+    <section class="map2">
+      <h2>Map 2: Weekend Spending and Out of State Customers</h2>
+      <p class="description"></p>
+      <img src="img/map2_weekend_vs_outofstate.png" alt="Bivariate map of weekend spending share and out of state customer share across New Jersey municipalities">
+    </section>
+
+    <section>
+      <h2>Map 3: Monthly Spending (Interactive)</h2>
+      <p class="description"></p>
+      <iframe src="maps/interactive_map.html" title="Interactive monthly spending map"></iframe>
+      <a class="fullscreen-link" href="maps/interactive_map.html" target="_blank">Open the interactive map in full screen</a>
+    </section>
+
+  </main>
+
+  <footer>
+    Muhammad Zaid, Final Project
+  </footer>
+
+</body>
+</html>
